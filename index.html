@@ -46,15 +46,57 @@
 		</header>
 		
 		<main>
+			<!-- Carousel: Other Books by the Author -->
+			<section>
+				<div id="carouselBooks" class="carousel slide" data-bs-ride="carousel">
+					<div class="carousel-indicators">
+						<button type="button" data-bs-target="#carouselBooks" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+						<button type="button" data-bs-target="#carouselBooks" data-bs-slide-to="1" aria-label="Slide 2"></button>
+						<button type="button" data-bs-target="#carouselBooks" data-bs-slide-to="2" aria-label="Slide 3"></button>
+					</div>
+					<div class="carousel-inner">
+						<figure class="carousel-item active">
+							<img src="images/book coveer 1.jpg" class="d-block w-100" alt="Other book by Vince Flynn">
+							<figcaption class="carousel-caption">
+								<h3>Other Books by Vince Flynn</h3>
+								<p>Explore more thrilling adventures</p>
+							</figcaption>
+						</figure>
+						<figure class="carousel-item">
+							<img src="images/book cover 2.jpg" class="d-block w-100" alt="Another book by Vince Flynn">
+							<figcaption class="carousel-caption">
+								<h3>Mitch Rapp Series</h3>
+								<p>Follow the complete series</p>
+							</figcaption>
+						</figure>
+						<figure class="carousel-item">
+							<img src="images/book-cover.jpg" class="d-block w-100" alt="Kill Shot book cover">
+							<figcaption class="carousel-caption">
+								<h3>Kill Shot</h3>
+								<p>The second book in the series</p>
+							</figcaption>
+						</figure>
+					</div>
+					<button class="carousel-control-prev" type="button" data-bs-target="#carouselBooks" data-bs-slide="prev">
+						<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+						<span class="visually-hidden">Previous</span>
+					</button>
+					<button class="carousel-control-next" type="button" data-bs-target="#carouselBooks" data-bs-slide="next">
+						<span class="carousel-control-next-icon" aria-hidden="true"></span>
+						<span class="visually-hidden">Next</span>
+					</button>
+				</div>
+			</section>
+
 			<!-- Book Cover and Author Section -->
 			<section>
 				<figure>
-					<img src="images/book-cover.jpg" alt="Kill Shot book cover">
+					<img src="images/book cover image.jpg" alt="Kill Shot book cover">
 				</figure>
 				<article>
 					<h2>About the Author</h2>
 					<figure>
-						<img src="images/author-vince-flynn.jpg" alt="Vince Flynn">
+						<img src="images/author vince flynn image.png" alt="Vince Flynn">
 					</figure>
 					<p>Vince Flynn was an American author known for his political thriller novels featuring the fictional assassin Mitch Rapp.</p>
 				</article>
@@ -68,6 +110,43 @@
 			<section>
 				<h2>Synopsis</h2>
 				<p>Synopsis content will be added here.</p>
+			</section>
+
+			<!-- Accordion: Table of Contents -->
+			<section>
+				<h2>Table of Contents</h2>
+				<div class="accordion" id="accordionTOC">
+					<section class="accordion-item">
+						<h3 class="accordion-header">
+							<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">Part One</button>
+						</h3>
+						<div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#accordionTOC">
+							<div class="accordion-body">
+								<p>Chapter content will be added here.</p>
+							</div>
+						</div>
+					</section>
+					<section class="accordion-item">
+						<h3 class="accordion-header">
+							<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">Part Two</button>
+						</h3>
+						<div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionTOC">
+							<div class="accordion-body">
+								<p>Chapter content will be added here.</p>
+							</div>
+						</div>
+					</section>
+					<section class="accordion-item">
+						<h3 class="accordion-header">
+							<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">Part Three</button>
+						</h3>
+						<div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionTOC">
+							<div class="accordion-body">
+								<p>Chapter content will be added here.</p>
+							</div>
+						</div>
+					</section>
+				</div>
 			</section>
 
 			<!-- Reviews Section -->
