@@ -19,6 +19,11 @@
 	font-style: normal;
 }
 
+/* Smooth scrolling */
+html {
+	scroll-behavior: smooth;
+}
+
 /* Base typography */
 body {
 	font-family: Georgia, "Times New Roman", serif;
@@ -39,10 +44,47 @@ h2 {
 	font-weight: normal;
 }
 
-/* Navigation brand */
+/* Navigation styling */
+.navbar {
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	padding: 0.75rem 1rem;
+}
+
 .navbar-brand {
 	font-family: "Thriller Bold", Impact, "Arial Black", sans-serif;
 	letter-spacing: 0.1em;
+	font-size: 1.5rem;
+	padding: 0.5rem 0;
+}
+
+.navbar-nav .nav-link {
+	padding: 0.5rem 1rem;
+	transition: all 0.3s ease;
+	border-radius: 4px;
+	margin: 0 0.25rem;
+}
+
+.navbar-nav .nav-link:hover {
+	background-color: rgba(255, 255, 255, 0.1);
+	transform: translateY(-2px);
+}
+
+.navbar-nav .nav-link:focus {
+	background-color: rgba(255, 255, 255, 0.15);
+}
+
+.dropdown-menu {
+	border: none;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-item {
+	padding: 0.5rem 1rem;
+	transition: background-color 0.2s ease;
+}
+
+.dropdown-item:hover {
+	background-color: #f8f9fa;
 }
 
 /* Carousel captions */
@@ -104,25 +146,45 @@ form button:hover {
 	background-color: #555;
 }
 
-/* Definition lists */
-dl {
-	margin: 1em 0;
-}
-
-dt {
-	font-weight: bold;
-	margin-top: 0.5em;
-}
-
-dd {
-	margin-left: 1.5em;
-	margin-bottom: 0.5em;
-}
 
 /* Image styling */
 figure img {
 	max-width: 100%;
 	height: auto;
+}
+
+/* Book cover image sizing */
+#about > figure {
+	max-width: 300px;
+	margin: 0 0 1em 0;
+}
+
+#about > figure img {
+	max-width: 100%;
+	height: auto;
+	max-height: 400px;
+	object-fit: contain;
+}
+
+/* Author image sizing */
+#about article figure {
+	max-width: 200px;
+	margin: 0 0 1em 0;
+}
+
+#about article figure img {
+	max-width: 100%;
+	height: auto;
+}
+
+/* Section spacing */
+section {
+	margin: 2em 0;
+}
+
+/* Article spacing */
+article {
+	margin: 1em 0;
 }
 
 /* Footer */
@@ -131,5 +193,45 @@ footer {
 	padding-top: 1em;
 	border-top: 1px solid #ddd;
 	text-align: center;
+}
+
+/* Carousel styling */
+.carousel {
+	margin-bottom: 2em;
+	max-width: 400px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.carousel-inner {
+	max-height: 300px;
+	overflow: hidden;
+}
+
+.carousel-item img {
+	width: 100%;
+	height: 300px;
+	object-fit: contain;
+	object-position: center;
+}
+
+/* Accordion styling */
+.accordion {
+	margin: 1em 0;
+}
+
+/* Tab panel styling */
+.nav-tabs {
+	margin-bottom: 1em;
+}
+
+.tab-content {
+	padding: 1em 0;
+}
+
+/* Responsive image handling */
+img {
+	max-width: 100%;
+	height: auto;
 }
 

@@ -20,23 +20,23 @@
 				<div class="collapse navbar-collapse" id="navbarNav">
 					<ul class="navbar-nav ms-auto">
 						<li class="nav-item">
-							<a href="#" class="nav-link">Home</a>
+							<a href="#home" class="nav-link">Home</a>
 						</li>
 						<li class="nav-item">
-							<a href="#" class="nav-link">About</a>
+							<a href="#about" class="nav-link">About</a>
 						</li>
 						<li class="nav-item">
-							<a href="#" class="nav-link">Reviews</a>
+							<a href="#reviews" class="nav-link">Reviews</a>
 						</li>
 						<li class="nav-item">
-							<a href="#" class="nav-link">Purchase</a>
+							<a href="#purchase" class="nav-link">Purchase</a>
 						</li>
 						<li class="nav-item dropdown">
 							<a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">More</a>
 							<ul class="dropdown-menu">
-								<li><a href="#" class="dropdown-item">Author Bio</a></li>
-								<li><a href="#" class="dropdown-item">Other Books</a></li>
-								<li><a href="#" class="dropdown-item">Publisher Info</a></li>
+								<li><a href="#about" class="dropdown-item">Author Bio</a></li>
+								<li><a href="#home" class="dropdown-item">Other Books</a></li>
+								<li><a href="#publisher" class="dropdown-item">Publisher Info</a></li>
 							</ul>
 						</li>
 					</ul>
@@ -47,7 +47,7 @@
 		
 		<main>
 			<!-- Carousel: Other Books by the Author -->
-			<section>
+			<section id="home">
 				<div id="carouselBooks" class="carousel slide" data-bs-ride="carousel">
 					<div class="carousel-indicators">
 						<button type="button" data-bs-target="#carouselBooks" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -56,24 +56,21 @@
 					</div>
 					<div class="carousel-inner">
 						<figure class="carousel-item active">
-							<img src="images/book coveer 1.jpg" class="d-block w-100" alt="Other book by Vince Flynn">
+							<img src="images/book cover image.jpg" class="d-block w-100" alt="Other book by Vince Flynn">
 							<figcaption class="carousel-caption">
-								<h3>Other Books by Vince Flynn</h3>
-								<p>Explore more thrilling adventures</p>
+								
 							</figcaption>
 						</figure>
 						<figure class="carousel-item">
-							<img src="images/book cover 2.jpg" class="d-block w-100" alt="Another book by Vince Flynn">
+							<img src="images/book coveer 1.jpg" class="d-block w-100" alt="Another book by Vince Flynn">
 							<figcaption class="carousel-caption">
-								<h3>Mitch Rapp Series</h3>
-								<p>Follow the complete series</p>
+								
 							</figcaption>
 						</figure>
 						<figure class="carousel-item">
-							<img src="images/book-cover.jpg" class="d-block w-100" alt="Kill Shot book cover">
+							<img src="images/book cover 2.jpg" class="d-block w-100" alt="Kill Shot book cover">
 							<figcaption class="carousel-caption">
-								<h3>Kill Shot</h3>
-								<p>The second book in the series</p>
+					
 							</figcaption>
 						</figure>
 					</div>
@@ -89,7 +86,8 @@
 			</section>
 
 			<!-- Book Cover and Author Section -->
-			<section>
+			<section id="about">
+                <h2> Book Cover and Author</h2>
 				<figure>
 					<img src="images/book cover image.jpg" alt="Kill Shot book cover">
 				</figure>
@@ -98,18 +96,22 @@
 					<figure>
 						<img src="images/author vince flynn image.png" alt="Vince Flynn">
 					</figure>
-					<p>Vince Flynn was an American author known for his political thriller novels featuring the fictional assassin Mitch Rapp.</p>
+					<p>Vince Flynn (1966-2013) was an American author known for his political thriller novels featuring the fictional assassin Mitch Rapp. Born in Saint Paul, Minnesota, Flynn worked in commercial real estate before becoming a full-time writer. His novels have been published in over twenty countries and have sold millions of copies worldwide. Several of his books have been adapted into films, including <cite>American Assassin</cite>.</p>
 				</article>
 				<article>
 					<h2>Quick Info</h2>
-					<p>Content will be added in later steps.</p>
+					<p><strong>Author:</strong> Vince Flynn</p>
+					<p><strong>Series:</strong> Mitch Rapp</p>
+					<p><strong>Publication Date:</strong> 2012</p>
+					<p><strong>Pages:</strong> 416</p>
 				</article>
 			</section>
 
 			<!-- Synopsis Section -->
 			<section>
 				<h2>Synopsis</h2>
-				<p>Synopsis content will be added here.</p>
+				<p>In the year following the Pan Am Lockerbie terrorist attack, Mitch Rapp is on his first assignment as a CIA operative. His target: a Libyan diplomat who is secretly involved in the attack. Rapp successfully completes his mission, but something about the job doesn't sit right with him. As he investigates further, he uncovers a conspiracy that goes deeper than he ever imagined.</p>
+				<p>Set in Paris, <cite>Kill Shot</cite> follows Rapp as he navigates the dangerous world of international espionage, facing enemies both foreign and domestic. The second book in the Mitch Rapp series, this thriller delivers non-stop action and suspense from one of America's most acclaimed thriller writers.</p>
 			</section>
 
 			<!-- Accordion: Table of Contents -->
@@ -120,68 +122,147 @@
 						<h3 class="accordion-header">
 							<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">Part One</button>
 						</h3>
-						<div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#accordionTOC">
-							<div class="accordion-body">
-								<p>Chapter content will be added here.</p>
-							</div>
+					<div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#accordionTOC">
+						<div class="accordion-body">
+							<ol>
+								<li>Chapter 1</li>
+								<li>Chapter 2</li>
+								<li>Chapter 3</li>
+								<li>Chapter 4</li>
+								<li>Chapter 5</li>
+							</ol>
 						</div>
+					</div>
 					</section>
 					<section class="accordion-item">
 						<h3 class="accordion-header">
 							<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">Part Two</button>
 						</h3>
-						<div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionTOC">
-							<div class="accordion-body">
-								<p>Chapter content will be added here.</p>
-							</div>
+					<div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionTOC">
+						<div class="accordion-body">
+							<ol>
+								<li>Chapter 6</li>
+								<li>Chapter 7</li>
+								<li>Chapter 8</li>
+								<li>Chapter 9</li>
+								<li>Chapter 10</li>
+							</ol>
 						</div>
+					</div>
 					</section>
 					<section class="accordion-item">
 						<h3 class="accordion-header">
 							<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">Part Three</button>
 						</h3>
-						<div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionTOC">
-							<div class="accordion-body">
-								<p>Chapter content will be added here.</p>
-							</div>
+					<div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionTOC">
+						<div class="accordion-body">
+							<ol>
+								<li>Chapter 11</li>
+								<li>Chapter 12</li>
+								<li>Chapter 13</li>
+								<li>Chapter 14</li>
+								<li>Chapter 15</li>
+							</ol>
 						</div>
+					</div>
 					</section>
 				</div>
 			</section>
 
 			<!-- Reviews Section -->
-			<section>
+			<section id="reviews">
 				<h2>Reviews</h2>
 				<article>
 					<blockquote>
-						<p>Review 1 content will be added here.</p>
-						<footer>Reviewer Name</footer>
+						<p>Vince Flynn delivers another heart-pounding thriller that keeps you on the edge of your seat from start to finish. <cite>Kill Shot</cite> is a masterclass in suspense.</p>
+						<footer>&mdash; <cite>Publishers Weekly</cite></footer>
 					</blockquote>
 				</article>
 				<article>
 					<blockquote>
-						<p>Review 2 content will be added here.</p>
-						<footer>Reviewer Name</footer>
+						<p>Mitch Rapp is one of the most compelling characters in modern thriller fiction. Flynn's attention to detail and realistic portrayal of espionage make this a must-read.</p>
+						<footer>&mdash; <cite>The New York Times Book Review</cite></footer>
 					</blockquote>
 				</article>
 				<article>
 					<blockquote>
-						<p>Review 3 content will be added here.</p>
-						<footer>Reviewer Name</footer>
+						<p>A gripping tale of revenge, justice, and the moral complexities of counterterrorism. Flynn's best work yet in the Mitch Rapp series.</p>
+						<footer>&mdash; <cite>Booklist</cite></footer>
 					</blockquote>
 				</article>
 			</section>
 
 			<!-- Buy Now Form Section -->
-			<section>
+			<section id="purchase">
 				<article>
 					<h2>Buy Now</h2>
-					<p>Buy-now form will be added here.</p>
+					<form>
+						<fieldset>
+							<legend>Purchase Information</legend>
+							<p>
+								<label for="name">Full Name</label>
+								<input type="text" id="name" name="name" required>
+							</p>
+							<p>
+								<label for="email">Email Address</label>
+								<input type="email" id="email" name="email" required>
+							</p>
+							<p>
+								<label for="quantity">Quantity</label>
+								<input type="number" id="quantity" name="quantity" min="1" value="1" required>
+							</p>
+							<p>
+								<label for="format">Format</label>
+								<select id="format" name="format" required>
+									<option value="">Select format</option>
+									<option value="hardcover">Hardcover</option>
+									<option value="paperback">Paperback</option>
+									<option value="ebook">E-Book</option>
+									<option value="audiobook">Audiobook</option>
+								</select>
+							</p>
+							<p>
+								<button type="submit">Add to Cart</button>
+							</p>
+						</fieldset>
+					</form>
 				</article>
-				<article>
-					<h2>Publisher Information</h2>
-					<p>Publisher information will be added here.</p>
-				</article>
+			</section>
+
+			<!-- Tab Panel: Publisher Information -->
+			<section id="publisher">
+				<h2>Publisher Information</h2>
+				<ul class="nav nav-tabs" role="tablist">
+					<li class="nav-item" role="presentation">
+						<button class="nav-link active" id="publisher-tab" data-bs-toggle="tab" data-bs-target="#publisher" type="button" role="tab" aria-controls="publisher" aria-selected="true">Publisher</button>
+					</li>
+					<li class="nav-item" role="presentation">
+						<button class="nav-link" id="details-tab" data-bs-toggle="tab" data-bs-target="#details" type="button" role="tab" aria-controls="details" aria-selected="false">Details</button>
+					</li>
+					<li class="nav-item" role="presentation">
+						<button class="nav-link" id="specs-tab" data-bs-toggle="tab" data-bs-target="#specs" type="button" role="tab" aria-controls="specs" aria-selected="false">Specifications</button>
+					</li>
+				</ul>
+				<div class="tab-content">
+					<div class="tab-pane fade show active" id="publisher" role="tabpanel" aria-labelledby="publisher-tab">
+						<p><strong>Publisher:</strong> Atria Books</p>
+						<p><strong>Imprint:</strong> Emily Bestler Books</p>
+						<p><strong>ISBN-10:</strong> 1416595202</p>
+						<p><strong>ISBN-13:</strong> 978-1416595208</p>
+					</div>
+					<div class="tab-pane fade" id="details" role="tabpanel" aria-labelledby="details-tab">
+						<p><strong>Language:</strong> English</p>
+						<p><strong>Genre:</strong> Thriller, Espionage Fiction</p>
+						<p><strong>Setting:</strong> Paris, France</p>
+						<p><strong>Time Period:</strong> 1990s</p>
+					</div>
+					<div class="tab-pane fade" id="specs" role="tabpanel" aria-labelledby="specs-tab">
+						<p><strong>Dimensions:</strong> 6 x 1.1 x 9 inches</p>
+						<p><strong>Weight:</strong> 1.2 pounds</p>
+						<p><strong>Binding:</strong> Hardcover</p>
+						<p><strong>Edition:</strong> First Edition</p>
+					</div>
+				</div>
 			</section>
 		</main>
 
